@@ -1,9 +1,10 @@
-# Luxe Vault – E-Commerce Web Prototype
+# Luxe Vault – Full-Stack E-Commerce Web Application (Sandbox)
 
 **Live Demo:** https://luxe-vault.store
 
-Educational full-stack web prototype of an online clothing store built as a personal project to explore storefront UI, product catalog filtering, cart logic, and simulated checkout flows.
+Personal full-stack web application built to explore modern storefront architecture, relational database design, admin workflows, and payment verification logic in a controlled test environment.
 
-- **Disclaimer:** Strictly a non-commercial educational sandbox (all orders, refunds, and payment checks are simulated for learning purposes).
+- **Key Features:** Product catalog with filtering, size selection, shopping cart persistence, admin dashboard, and simulated checkout/payment verification flows.
+- **Environment:** Running strictly in test/sandbox mode for educational and portfolio demonstration purposes (no real commercial transactions).
 - **Tech Stack:** Next.js, TypeScript, Tailwind CSS, Supabase (PostgreSQL).
-- **Development Workflow:** Product structure, user flows, and functional testing managed independently with AI-assisted code generation (Claude).
+- **Development Workflow:** System architecture, database structure, user flows, and functional testing managed independently with AI-assisted code generation (Claude).
