@@ -1,6 +1,6 @@
 # Luxe Vault – E-Commerce Web Prototype
 
-**Live Demo:** https://luxe-vault-hlb1.vercel.app
+**Live Demo:** https://luxe-vault.store
 
 Educational full-stack web prototype of an online clothing store built as a personal project to explore storefront UI, product catalog filtering, cart logic, and simulated checkout flows.
 
